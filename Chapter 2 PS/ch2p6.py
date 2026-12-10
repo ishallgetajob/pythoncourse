@@ -2,4 +2,4 @@
 
 n = int(input("enter the number you wanna find the square of: "))
 
-print("The square of", n, "is:", n*n)
+print("The square of", n, "is:", n*n) #or n**2
