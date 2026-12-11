@@ -1,12 +1,6 @@
-#intro to strings
+#negative slicing
 
 name = "spongebob"
-print("full string:", name)
 
-#string slicing
-name = "spongebob"
-slicing = name[0:4] #includes the character from index 0 to 3 excluding index 4
-print("string after slicing:", slicing)
-#or we can just directly print the sliced string as 
-print("directly sliced string:", name[1:5])
-
+print(name[-3:]) #this prints 'bob'
+print(name[-3:-1]) #this prints 'bo' as index -1 i.e. the last 'b' is not included
