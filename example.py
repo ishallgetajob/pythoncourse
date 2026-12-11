@@ -1,15 +1,12 @@
-# # input function
+#intro to strings
 
+name = "spongebob"
+print("full string:", name)
 
-# name = input("Enter your name: " )
-# age = input("Enter the age: "   )
+#string slicing
+name = "spongebob"
+slicing = name[0:4] #includes the character from index 0 to 3 excluding index 4
+print("string after slicing:", slicing)
+#or we can just directly print the sliced string as 
+print("directly sliced string:", name[1:5])
 
-# print("your name is", name, "and your age is", age)
-
-
-# typecasting
-
-a = "42.2"
-# print(type(a)) -----> prints str
-f=float(a) 
-print(type(f))  # -----> prints float
