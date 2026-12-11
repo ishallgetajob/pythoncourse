@@ -1,12 +1,21 @@
-# slicing with skip value
+#string functions
 
 word = "spongebob"
-print(word[1:6:3]) #prints 'pg'
-# the 1:6 prints index 1 to 5 i.e 'ponge'
-# the 3 at last is just the gap from indexes thats 
-# gon be included from 'ponge' i.e 'pg' which is the ans.
 
-print(word[0::2]) #prints 'sogbb'
-#here [0:] covers the chars from index 0 till the end i.e.
-#'spongebob' and 2 is just the gap that filters the excluded
-#letters out which results to the final output as 'sogbb'
+print("length of the string: ", len(word))
+
+print("string ends with bob?", word.endswith("bob"))
+
+print("string starts with bob?", word.startswith("bob"))
+
+print("string starts with spong?", word.startswith("spong"))
+
+print("find b:", word.find("b"))
+
+str = "i am so cool and funny"
+
+print("Capitalize the first character:", str.capitalize())
+
+print("Replace 'funny' with 'niche':", str.replace("funny", "niche"))
+
+print("How many number of n's?", str.count("n"))
