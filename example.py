@@ -15,5 +15,3 @@ print(tuples) #does not change the original items
 
 t = tuples.index("patrick") #returns the index position of the value
 print(t)
-
-print(len(tuples)) #returns the total no. of items
