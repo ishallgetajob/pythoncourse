@@ -1,21 +1,38 @@
-#string functions
+#mutability of lists
 
-word = "spongebob"
+lists = [3, "apples", "tall", 6.4]
 
-print("length of the string: ", len(word))
+print(lists)
+#lists are mutable i.e if we modify them, then the original value will be lost
 
-print("string ends with bob?", word.endswith("bob"))
+lists[0] = 4
+print(lists) #3 is replaced by 4
 
-print("string starts with bob?", word.startswith("bob"))
+#some list methods
 
-print("string starts with spong?", word.startswith("spong"))
+lists.append("six seven")
+print(lists) #appends six seven at the end of the list
 
-print("find b:", word.find("b"))
+lists.reverse()
+print(lists) #reverses the list
 
-str = "i am so cool and funny"
+lists.insert(2, "hello") #this will add 'hello' at index 2
+print(lists)
 
-print("Capitalize the first character:", str.capitalize())
+lists.pop(2) #deletes/pops ELEMENT AT INDEX 2
+print(lists)
 
-print("Replace 'funny' with 'niche':", str.replace("funny", "niche"))
+lists.remove("tall") #deletes ELEMENT NAMED tall
+print(lists)
 
-print("How many number of n's?", str.count("n"))
+
+l1 = [5,23,54,1,12,35]
+
+l1.sort() #sorts the list in ascending order
+print(l1)
+
+l1.reverse() #reverses the list or if we wanna sort it in desc order, we can
+print(l1) #just combine both sort and reverse functions
+
+l1.insert(1, 47)
+print(l1)
